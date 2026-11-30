@@ -7,3 +7,5 @@
 [Div-3 2278](https://codeforces.com/contest/2278)
 
 [Div-4 2290](https://codeforces.com/contest/2290)
+
+[Div-3 2292](https://codeforces.com/contest/2292)
